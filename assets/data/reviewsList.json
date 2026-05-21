@@ -1,0 +1,212 @@
+[
+  {
+    "userName": "Savannah Nguyen",
+    "userImage": "assets/images/pic/img.png",
+    "date": "05 May, 2025",
+    "userRating": 5,
+    "comment": "Amazing experience! The staff was very professional and the room view was breathtaking."
+  },
+  {
+    "userName": "Wade Warren",
+    "userImage": "assets/images/pic/img_1.png",
+    "date": "04 May, 2025",
+    "userRating": 3,
+    "comment": "Average stay, rooms could be cleaner. However, the breakfast was decent."
+  },
+  {
+    "userName": "Robert Fox",
+    "userImage": "assets/images/pic/img_2.png",
+    "date": "01 May, 2025",
+    "userRating": 1,
+    "comment": "Very bad experience. AC was not working and staff was rude when complained."
+  },
+  {
+    "userName": "Jane Cooper",
+    "userImage": "assets/images/pic/img_1.png",
+    "date": "02 May, 2025",
+    "userRating": 4,
+    "comment": "Good food and nice pool area. The kids enjoyed the water slides a lot."
+  },
+  {
+    "userName": "Albert Flores",
+    "userImage": "assets/images/pic/img_1.png",
+    "date": "03 May, 2025",
+    "userRating": 2,
+    "comment": "Service was very slow, not worth the money. Waiting time for check-in was too long."
+  },
+  {
+    "userName": "Cameron Williamson",
+    "userImage": "assets/images/pic/img_2.png",
+    "date": "08 April, 2025",
+    "userRating": 4,
+    "comment": "Great stay. The bed was extremely comfortable and the location is perfect."
+  },
+  {
+    "userName": "Devon Lane",
+    "userImage": "assets/images/pic/img_3.png",
+    "date": "10 April, 2025",
+    "userRating": 5,
+    "comment": "Absolute luxury! Everything from the lobby to the room was top-notch."
+  },
+  {
+    "userName": "Kathryn Murphy",
+    "userImage": "assets/images/pic/img_4.png",
+    "date": "12 April, 2025",
+    "userRating": 5,
+    "comment": "Best hospitality I have ever experienced. Will definitely visit again."
+  },
+  {
+    "userName": "Guy Hawkins",
+    "userImage": "assets/images/pic/img_3.png",
+    "date": "14 April, 2025",
+    "userRating": 3,
+    "comment": "Decent place but very noisy due to construction nearby."
+  },
+  {
+    "userName": "Kristin Watson",
+    "userImage": "assets/images/pic/img_3.png",
+    "date": "15 April, 2025",
+    "userRating": 2,
+    "comment": "The room smelled like smoke even though I booked a non-smoking room."
+  },
+  {
+    "userName": "Jacob Jones",
+    "userImage": "assets/images/pic/img_1.png",
+    "date": "18 April, 2025",
+    "userRating": 4,
+    "comment": "Value for money. The gym facilities are excellent for fitness lovers."
+  },
+  {
+    "userName": "Cody Fisher",
+    "userImage": "assets/images/pic/img.png",
+    "date": "20 April, 2025",
+    "userRating": 5,
+    "comment": "Hidden gem! The garden restaurant has the best pasta in town."
+  },
+  {
+    "userName": "Bessie Cooper",
+    "userImage": "assets/images/pic/img_4.png",
+    "date": "22 April, 2025",
+    "userRating": 1,
+    "comment": "Worst experience. They lost my laundry and didn't even apologize."
+  },
+  {
+    "userName": "Marvin McKinney",
+    "userImage": "assets/images/pic/img_4.png",
+    "date": "25 April, 2025",
+    "userRating": 4,
+    "comment": "Very clean and modern. The smart room features were a nice touch."
+  },
+  {
+    "userName": "Courtney Henry",
+    "userImage": "assets/images/pic/img_5.png",
+    "date": "28 April, 2025",
+    "userRating": 5,
+    "comment": "Perfect for business trips. High-speed internet and quiet workspace."
+  },
+  {
+    "userName": "Theresa Webb",
+    "userImage": "assets/images/pic/img_5.png",
+    "date": "30 April, 2025",
+    "userRating": 3,
+    "comment": "The hotel is a bit old, but well-maintained. Friendly staff."
+  },
+  {
+    "userName": "Arlene McCoy",
+    "userImage": "assets/images/pic/img_2.png",
+    "date": "01 May, 2025",
+    "userRating": 4,
+    "comment": "Beautiful balcony view of the sea. Had a very relaxing time."
+  },
+  {
+    "userName": "Eleanor Pena",
+    "userImage": "assets/images/pic/img.png",
+    "date": "02 May, 2025",
+    "userRating": 2,
+    "comment": "The elevator was broken most of the time. Not good for elders."
+  },
+  {
+    "userName": "Darrell Steward",
+    "userImage": "assets/images/pic/img_5.png",
+    "date": "05 May, 2025",
+    "userRating": 5,
+    "comment": "Exceptional service! They arranged a surprise cake for my birthday."
+  },
+  {
+    "userName": "Ralph Edwards",
+    "userImage": "assets/images/pic/img.png",
+    "date": "06 May, 2025",
+    "userRating": 3,
+    "comment": "Standard hotel. Nothing special but gets the job done for a night."
+  },
+  {
+    "userName": "Darlene Robertson",
+    "userImage": "assets/images/pic/img_6.png",
+    "date": "08 May, 2025",
+    "userRating": 4,
+    "comment": "Great location near the metro station. Very convenient for travel."
+  },
+  {
+    "userName": "Jenny Wilson",
+    "userImage": "assets/images/pic/img_6.png",
+    "date": "10 May, 2025",
+    "userRating": 5,
+    "comment": "Loved the rooftop pool! The night view of the city is incredible."
+  },
+  {
+    "userName": "Leslie Alexander",
+    "userImage": "assets/images/pic/img_6.png",
+    "date": "12 May, 2025",
+    "userRating": 1,
+    "comment": "Too expensive for what they offer. Better options available nearby."
+  },
+  {
+    "userName": "Ronald Richards",
+    "userImage": "assets/images/pic/img_7.png",
+    "date": "14 May, 2025",
+    "userRating": 4,
+    "comment": "Security is very good here. I felt safe as a solo traveler."
+  },
+  {
+    "userName": "Annette Black",
+    "userImage": "assets/images/pic/img_7.png",
+    "date": "15 May, 2025",
+    "userRating": 5,
+    "comment": "The spa and massage were out of this world. Best relaxation ever."
+  },
+  {
+    "userName": "Dianne Russell",
+    "userImage": "assets/images/pic/img_6.png",
+    "date": "18 May, 2025",
+    "userRating": 2,
+    "comment": "No parking available even though it was mentioned in the booking."
+  },
+  {
+    "userName": "Floyd Miles",
+    "userImage": "assets/images/pic/img_8.png",
+    "date": "20 May, 2025",
+    "userRating": 4,
+    "comment": "The breakfast buffet had so many varieties. Loved the omelets!"
+  },
+  {
+    "userName": "Esther Howard",
+    "userImage": "assets/images/pic/img_8.png",
+    "date": "22 May, 2025",
+    "userRating": 5,
+    "comment": "Clean, cozy, and classy. The aesthetic of the hotel is 10/10."
+  },
+  {
+    "userName": "Jerome Bell",
+    "userImage": "assets/images/pic/img_9.png",
+    "date": "25 May, 2025",
+    "userRating": 3,
+    "comment": "Check-out process took 40 minutes. Very frustrated at the end."
+  },
+  {
+    "userName": "Brooklyn Simmons",
+    "userImage": "assets/images/pic/img_9.png",
+    "date": "27 May, 2025",
+    "userRating": 5,
+    "comment": "Excellent stay! The concierge helped us plan our whole city tour."
+  }
+]

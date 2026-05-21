@@ -1,0 +1,12 @@
+[
+  { "id": "1", "name": "Mumbai", "image": "assets/images/city/mumbai.png" },
+  { "id": "2", "name": "Goa", "image": "assets/images/city/goa.png" },
+  { "id": "3", "name": "Jaipur", "image": "assets/images/city/jaipur.png" },
+  { "id": "4", "name": "Manali", "image": "assets/images/city/manali.png" },
+
+  { "id": "5", "name": "Surat", "image": "assets/images/city/surat1.png" },
+  { "id": "6", "name": "Delhi", "image": "assets/images/city/delhi.png" },
+  { "id": "7", "name": "Bangalore", "image": "assets/images/city/bangalore.png" },
+  { "id": "8", "name": "Kerala", "image": "assets/images/city/kerala.png" },
+  { "id": "9", "name": "Hyderabad", "image": "assets/images/city/hyderabad.png" }
+]
