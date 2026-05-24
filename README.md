@@ -20,4 +20,3 @@ A beautifully designed, production-ready Flutter hotel booking application with 
 * **Language:** Dart
 * **Database/Backend:** Firebase Authentication & Cloud Firestore
 
-ithub.com/PoonamSolanke21/hotel-booking-app.git](https://github.com/PoonamSolanke21/hotel-booking-app.git)
